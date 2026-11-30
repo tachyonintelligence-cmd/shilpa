@@ -1,2 +1,5 @@
-# shilpa
-Digital visiting card — Shilpa [cb:e33958dc-6a0b-491b-b0f9-959451eeab90]
+# Shilpa — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/shilpa/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
