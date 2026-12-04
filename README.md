@@ -1,5 +1,5 @@
 # Shilpa — Digital Visiting Card
 
-Live site: https://tachyonintelligence-cmd.github.io/shilpa/
+Live site: https://shilpa.tachyonintelligence.info/
 
 Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
